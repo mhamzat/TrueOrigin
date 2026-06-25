@@ -1,0 +1,74 @@
+[
+	{
+		"brandPatterns": ["president's choice", "presidents choice", "pc ", "pc"],
+		"brand": "President's Choice",
+		"importer": "Loblaw Companies Limited",
+		"parentCompany": "Loblaw Companies Ltd.",
+		"notes": "Private label sold at Loblaws, No Frills, Real Canadian Superstore",
+		"confidence": "medium"
+	},
+	{
+		"brandPatterns": ["no name", "noname"],
+		"brand": "No Name",
+		"importer": "Loblaw Companies Limited",
+		"parentCompany": "Loblaw Companies Ltd.",
+		"notes": "Loblaw value private label",
+		"confidence": "medium"
+	},
+	{
+		"brandPatterns": ["metro", "irresistibles", "selection"],
+		"brand": "Metro / Irresistibles",
+		"importer": "Metro Inc.",
+		"parentCompany": "Metro Inc.",
+		"notes": "Metro private label and house brands",
+		"confidence": "medium"
+	},
+	{
+		"brandPatterns": ["bulk barn", "bulkbarn"],
+		"brand": "Bulk Barn",
+		"importer": "Bulk Barn Foods Limited",
+		"parentCompany": "Bulk Barn Foods Limited",
+		"notes": "Bulk retailer; may source through multiple import brokers",
+		"confidence": "medium"
+	},
+	{
+		"brandPatterns": ["natural delights", "bard valley"],
+		"brand": "Natural Delights",
+		"importer": "Natural Delights",
+		"parentCompany": "Bard Valley Medjool Date Growers",
+		"notes": "US-grown Medjool dates; distributed in Canada",
+		"confidence": "high"
+	},
+	{
+		"brandPatterns": ["sultan", "sultan dates"],
+		"brand": "Sultan",
+		"importer": "Sultan Date Company",
+		"parentCompany": "Various MENA exporters",
+		"notes": "Common Middle East / North Africa date brand in Canadian stores",
+		"confidence": "medium"
+	},
+	{
+		"brandPatterns": ["ocean spray"],
+		"brand": "Ocean Spray",
+		"importer": "Ocean Spray Cranberries Inc.",
+		"parentCompany": "Ocean Spray",
+		"notes": "Included for non-MVP product testing",
+		"confidence": "low"
+	},
+	{
+		"brandPatterns": ["bella vita", "filippo berio", "bertolli"],
+		"brand": "Olive oil brands",
+		"importer": "Various EU exporters",
+		"parentCompany": "Multiple",
+		"notes": "Olive oil MVP brands",
+		"confidence": "medium"
+	},
+	{
+		"brandPatterns": ["billy bee", "dutch gold", "manuka health"],
+		"brand": "Honey brands",
+		"importer": "Various",
+		"parentCompany": "Multiple",
+		"notes": "Honey MVP brands common in Canadian grocery",
+		"confidence": "medium"
+	}
+]

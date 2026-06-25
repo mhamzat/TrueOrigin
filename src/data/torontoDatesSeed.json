@@ -1,0 +1,187 @@
+[
+	{
+		"barcode": "8480000168467",
+		"name": "Hacendado Pitted Dates",
+		"brand": "Hacendado",
+		"store": "Comparable import brand (OFF verified)",
+		"notes": "Real OFF product — label shows Tunisia origin; validates full pipeline"
+	},
+	{
+		"barcode": "3068233500404",
+		"name": "Dattes Deglet Nour de Tunisie",
+		"brand": "La Favorite",
+		"store": "International import (OFF verified)",
+		"notes": "Explicit Tunisia origin on label; Deglet Noor variety"
+	},
+	{
+		"barcode": "20534479",
+		"name": "Alesto Deglet Noor Dates",
+		"brand": "Alesto / LIDL",
+		"store": "Import comparator (OFF verified)",
+		"notes": "European import brand; tests classifier on Deglet Noor"
+	},
+	{
+		"barcode": "062000058012",
+		"name": "President's Choice Medjool Dates",
+		"brand": "President's Choice",
+		"store": "Loblaws / Real Canadian Superstore",
+		"notes": "Private label — label may say 'Product of Canada' after repackaging",
+		"fallbackProduct": {
+			"productName": "President's Choice Medjool Dates",
+			"brands": "President's Choice",
+			"categories": ["Dates", "Dried fruits", "Fruits"],
+			"origins": "Product of Canada",
+			"manufacturingPlaces": "Toronto, ON",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058029",
+		"name": "No Name Pitted Dates",
+		"brand": "No Name",
+		"store": "No Frills / Loblaws",
+		"notes": "Value private label; obscures farm origin with Canadian packaging address",
+		"fallbackProduct": {
+			"productName": "No Name Pitted Dates",
+			"brands": "No Name",
+			"categories": ["Dates", "Dried fruits", "Pitted dates"],
+			"origins": "",
+			"manufacturingPlaces": "Brampton, ON",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058036",
+		"name": "President's Choice Deglet Noor Dates",
+		"brand": "President's Choice",
+		"store": "Loblaws",
+		"notes": "Deglet Noor under PC brand — likely Tunisia/Algeria origin",
+		"fallbackProduct": {
+			"productName": "President's Choice Deglet Noor Dates",
+			"brands": "President's Choice",
+			"categories": ["Dates", "Deglet Noor dates", "Dried fruits"],
+			"origins": "Prepared in Canada",
+			"manufacturingPlaces": "Canada",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058043",
+		"name": "Irresistibles Medjool Dates",
+		"brand": "Irresistibles",
+		"store": "Metro",
+		"notes": "Metro private label — highlights local branding",
+		"fallbackProduct": {
+			"productName": "Irresistibles Medjool Dates",
+			"brands": "Irresistibles, Metro",
+			"categories": ["Dates", "Medjool dates", "Dried fruits"],
+			"origins": "",
+			"manufacturingPlaces": "Montreal, QC",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058050",
+		"name": "Selection Pitted Dates",
+		"brand": "Selection",
+		"store": "Metro / Food Basics",
+		"notes": "Metro value brand",
+		"fallbackProduct": {
+			"productName": "Selection Pitted Dates",
+			"brands": "Selection, Metro",
+			"categories": ["Dates", "Pitted dates", "Dried fruits"],
+			"origins": "Product of Canada",
+			"manufacturingPlaces": "Canada",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058067",
+		"name": "Bulk Barn Fancy Medjool Dates",
+		"brand": "Bulk Barn",
+		"store": "Bulk Barn",
+		"notes": "Bulk retailer house packaging — origin often unstated",
+		"fallbackProduct": {
+			"productName": "Fancy Medjool Dates",
+			"brands": "Bulk Barn",
+			"categories": ["Dates", "Medjool dates", "Dried fruits"],
+			"origins": "",
+			"manufacturingPlaces": "Aurora, ON",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "060383030386",
+		"name": "Sultan Pitted Dates",
+		"brand": "Sultan",
+		"store": "Metro / Food Basics",
+		"notes": "Common MENA-sourced date brand in Ontario",
+		"fallbackProduct": {
+			"productName": "Sultan Pitted Dates",
+			"brands": "Sultan",
+			"categories": ["Dates", "Pitted dates", "Dried fruits"],
+			"origins": "",
+			"manufacturingPlaces": "",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058074",
+		"name": "President's Choice Organic Pitted Dates",
+		"brand": "President's Choice",
+		"store": "Loblaws",
+		"notes": "Organic line — 'Product of Canada' after repackaging",
+		"fallbackProduct": {
+			"productName": "PC Organics Pitted Dates",
+			"brands": "President's Choice, PC Organics",
+			"categories": ["Dates", "Organic", "Pitted dates"],
+			"origins": "Product of Canada",
+			"manufacturingPlaces": "Toronto, ON",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "6224010831391",
+		"name": "Emirates Dates",
+		"brand": "Unknown",
+		"store": "International grocery Toronto",
+		"notes": "OFF verified — UAE origin dates"
+	},
+	{
+		"barcode": "062000058081",
+		"name": "No Name Whole Dates",
+		"brand": "No Name",
+		"store": "FreshCo",
+		"notes": "Whole dates under Loblaw value brand",
+		"fallbackProduct": {
+			"productName": "No Name Whole Dates",
+			"brands": "No Name",
+			"categories": ["Dates", "Whole dates", "Dried fruits"],
+			"origins": "",
+			"manufacturingPlaces": "Brampton, ON",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "062000058098",
+		"name": "Irresistibles Pitted Deglet Noor",
+		"brand": "Irresistibles",
+		"store": "Metro",
+		"notes": "Deglet Noor under Metro branding",
+		"fallbackProduct": {
+			"productName": "Irresistibles Pitted Deglet Noor Dates",
+			"brands": "Irresistibles",
+			"categories": ["Dates", "Deglet Noor dates", "Pitted dates"],
+			"origins": "Prepared in Canada",
+			"manufacturingPlaces": "Montreal, QC",
+			"countries": "Canada"
+		}
+	},
+	{
+		"barcode": "6291100213146",
+		"name": "UAE Dates",
+		"brand": "UAE",
+		"store": "Middle Eastern grocery Toronto",
+		"notes": "OFF verified — explicit UAE branding"
+	}
+]
